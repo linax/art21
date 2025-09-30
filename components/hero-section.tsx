@@ -1,8 +1,13 @@
+"use client"
+
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Play, Heart, Users, Building2, Sparkles, Palette } from "lucide-react"
+import { ArrowRight, Play, Heart, Users, Building2, Sparkles } from "lucide-react"
+import { useRouter } from "next/navigation"
 import Image from "next/image"
 
 export function HeroSection() {
+  const router = useRouter()
+
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background with gradient overlay */}
@@ -19,30 +24,36 @@ export function HeroSection() {
           <div className="text-center lg:text-left">
             <div className="inline-flex items-center px-4 py-2 bg-secondary/10 rounded-full text-secondary-foreground mb-6">
               <Sparkles className="w-4 h-4 mr-2" />
-              <span className="text-sm font-medium">Arte que transforma espacios</span>
+              <span className="text-sm font-medium">Empresa B con propósito social</span>
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-balance mb-6">
-              Arte inclusivo que crea <span className="text-primary">experiencias terapéuticas</span>
+              Arte inclusivo que crea <span className="text-primary">experiencias de bienestar</span> en espacios de
+              salud
             </h1>
 
             <p className="text-lg sm:text-xl text-muted-foreground text-pretty mb-8 max-w-2xl">
-              Transformamos el talento artístico de adultos con síndrome de Down en soluciones corporativas que
-              promueven inclusión, bienestar y sanación en espacios empresariales y de salud.
+              Transformamos espacios de salud en ambientes terapéuticos a través de arte inclusivo, mejorando la
+              experiencia del paciente mientras generamos impacto social real.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-                Descubre nuestras experiencias
+              <Button
+                size="lg"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground"
+                onClick={() => router.push("/configurador")}
+              >
+                Transforma tu espacio ahora
                 <ArrowRight className="w-5 h-5 ml-2" />
               </Button>
               <Button
                 size="lg"
                 variant="outline"
                 className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent"
+                onClick={() => router.push("/casos-exito")}
               >
                 <Play className="w-5 h-5 mr-2" />
-                Ver video
+                Ver casos de éxito
               </Button>
             </div>
 
@@ -53,7 +64,7 @@ export function HeroSection() {
                   <Users className="w-5 h-5 text-primary mr-2" />
                   <span className="text-2xl font-bold text-foreground">50+</span>
                 </div>
-                <p className="text-sm text-muted-foreground">Artistas participantes</p>
+                <p className="text-sm text-muted-foreground">Artistas beneficiados</p>
               </div>
               <div>
                 <div className="flex items-center justify-center lg:justify-start mb-2">
@@ -65,9 +76,9 @@ export function HeroSection() {
               <div>
                 <div className="flex items-center justify-center lg:justify-start mb-2">
                   <Heart className="w-5 h-5 text-primary mr-2" />
-                  <span className="text-2xl font-bold text-foreground">15+</span>
+                  <span className="text-2xl font-bold text-foreground">60%</span>
                 </div>
-                <p className="text-sm text-muted-foreground">Fundaciones aliadas</p>
+                <p className="text-sm text-muted-foreground">Utilidades a fundaciones</p>
               </div>
             </div>
           </div>
@@ -95,7 +106,7 @@ export function HeroSection() {
 
             <div className="absolute -bottom-4 -right-4 bg-card border border-border rounded-lg p-4 shadow-lg">
               <div className="flex items-center space-x-2">
-                <Palette className="w-4 h-4 text-primary" />
+                <Heart className="w-4 h-4 text-primary" />
                 <span className="text-sm font-medium">Arte auténtico</span>
               </div>
             </div>

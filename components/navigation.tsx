@@ -2,10 +2,12 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import { useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Menu, X, Heart, Palette, Users, Building2, Phone } from "lucide-react"
 
 export function Navigation() {
+  const router = useRouter()
   const [isOpen, setIsOpen] = useState(false)
 
   const navItems = [
@@ -13,8 +15,13 @@ export function Navigation() {
     { href: "/artistas", label: "Artistas", icon: Users },
     { href: "/aplicaciones", label: "Aplicaciones", icon: Building2 },
     { href: "/fundaciones", label: "Fundaciones", icon: Heart },
-    { href: "/contacto", label: "Contacto", icon: Phone },
+    { href: "/casos-exito", label: "Casos de Éxito", icon: Phone },
   ]
+
+  const handleRequestProposal = () => {
+    router.push("/configurador")
+    setIsOpen(false)
+  }
 
   return (
     <nav className="bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50 w-full border-b border-border">
@@ -39,7 +46,9 @@ export function Navigation() {
                 <span>{item.label}</span>
               </Link>
             ))}
-            <Button className="bg-primary hover:bg-primary/90">Solicitar Propuesta</Button>
+            <Button className="bg-primary hover:bg-primary/90" onClick={handleRequestProposal}>
+              Solicitar Propuesta
+            </Button>
           </div>
 
           {/* Mobile menu button */}
@@ -66,7 +75,9 @@ export function Navigation() {
                 </Link>
               ))}
               <div className="px-3 py-2">
-                <Button className="w-full bg-primary hover:bg-primary/90">Solicitar Propuesta</Button>
+                <Button className="w-full bg-primary hover:bg-primary/90" onClick={handleRequestProposal}>
+                  Solicitar Propuesta
+                </Button>
               </div>
             </div>
           </div>

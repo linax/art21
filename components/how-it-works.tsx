@@ -1,49 +1,56 @@
+"use client"
+
 import { Card, CardContent } from "@/components/ui/card"
-import { Palette, Settings, Wrench, BarChart3 } from "lucide-react"
+import { Upload, Palette, Eye, CheckCircle2 } from "lucide-react"
+import { Button } from "@/components/ui/button"
+import { ArrowRight } from "lucide-react"
+import { useRouter } from "next/navigation"
 
 const steps = [
   {
-    icon: Palette,
-    title: "Selección artística",
+    icon: Upload,
+    title: "Sube tu espacio",
     description:
-      "Curamos obras únicas de nuestros artistas con síndrome de Down, seleccionando piezas que generen impacto emocional y terapéutico.",
+      "Comparte fotos o video de tu espacio. Nuestro sistema detecta automáticamente las dimensiones y características del lugar.",
     color: "text-primary",
   },
   {
-    icon: Settings,
-    title: "Adaptación terapéutica",
+    icon: Palette,
+    title: "Explora y selecciona",
     description:
-      "Diseñamos la implementación según las necesidades específicas del espacio, considerando factores psicológicos y ambientales.",
+      "Navega nuestra galería de diseños inclusivos, filtra por estilo y temática, y conoce la historia de cada artista.",
     color: "text-secondary",
   },
   {
-    icon: Wrench,
-    title: "Instalación profesional",
+    icon: Eye,
+    title: "Visualiza en 3D",
     description:
-      "Nuestros equipos especializados se encargan de cada proyecto con el máximo cuidado y atención al detalle.",
+      "Recibe renders 3D personalizados de tu espacio decorado con el arte seleccionado, más alternativas sugeridas.",
     color: "text-accent",
   },
   {
-    icon: BarChart3,
-    title: "Impacto medible",
+    icon: CheckCircle2,
+    title: "Solicita tu proyecto",
     description:
-      "Evaluamos el bienestar y la inclusión generada, proporcionando métricas concretas del impacto positivo.",
+      "Obtén cotización automática y solicita el inicio. Nuestro equipo se contacta en 24 horas para coordinar la instalación.",
     color: "text-chart-2",
   },
 ]
 
 export function HowItWorks() {
+  const router = useRouter()
+
   return (
     <section className="py-24 bg-muted/30">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl font-bold text-balance mb-4">Cómo funciona nuestro proceso</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-balance mb-4">Cómo funciona</h2>
           <p className="text-lg text-muted-foreground text-pretty max-w-2xl mx-auto">
-            Un enfoque sistemático que garantiza resultados excepcionales en cada proyecto
+            Transforma tu espacio de salud en 4 pasos simples
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {steps.map((step, index) => (
             <Card key={index} className="relative group hover:shadow-lg transition-all duration-300">
               <CardContent className="p-6">
@@ -59,11 +66,18 @@ export function HowItWorks() {
 
                   <h3 className="text-xl font-semibold mb-3 text-balance">{step.title}</h3>
 
-                  <p className="text-muted-foreground text-pretty">{step.description}</p>
+                  <p className="text-muted-foreground text-pretty text-sm leading-relaxed">{step.description}</p>
                 </div>
               </CardContent>
             </Card>
           ))}
+        </div>
+
+        <div className="text-center">
+          <Button size="lg" className="bg-primary hover:bg-primary/90" onClick={() => router.push("/configurador")}>
+            Comenzar ahora
+            <ArrowRight className="w-5 h-5 ml-2" />
+          </Button>
         </div>
 
         {/* Connection lines for desktop */}
