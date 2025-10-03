@@ -87,8 +87,8 @@ export function HeroSection() {
           <div className="relative">
             <div className="relative w-full h-96 lg:h-[500px] rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-primary/20">
               <Image
-                src="/placeholder-dhyrp.png"
-                alt="Arte inclusivo en espacios corporativos"
+                src="/modern-hospital-hall-decorated-with-vibrant-colorf.jpg"
+                alt="Hall de hospital decorado con mural colorido de arte inclusivo"
                 fill
                 className="object-cover"
                 priority
