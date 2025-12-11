@@ -4,7 +4,7 @@ import { useState } from "react"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
-import { Menu, X, Heart, Palette, Users, Building2, Phone } from "lucide-react"
+import { Menu, X, Heart, Palette, Users, Building2, Star } from "lucide-react"
 
 export function Navigation() {
   const router = useRouter()
@@ -15,7 +15,7 @@ export function Navigation() {
     { href: "/artistas", label: "Artistas", icon: Users },
     { href: "/aplicaciones", label: "Aplicaciones", icon: Building2 },
     { href: "/fundaciones", label: "Fundaciones", icon: Heart },
-    { href: "/casos-exito", label: "Casos de Éxito", icon: Phone },
+    { href: "/casos-exito", label: "Casos de Éxito", icon: Star },
   ]
 
   const handleRequestProposal = () => {
