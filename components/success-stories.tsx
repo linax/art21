@@ -12,21 +12,21 @@ import { CaseStudyModal } from "./case-study-modal"
 const successStories = [
   {
     id: 1,
-    title: "Transformación del Hospital San José",
+    title: "Resonador Centro Médico Reñaca UC Christus",
     client: "Hospital San José",
     sector: "Salud",
-    location: "Bogotá, Colombia",
+    location: "Viña del mar, Chile",
     duration: "3 meses",
-    completedDate: "Marzo 2023",
+    completedDate: "Septiembre 2025",
     challenge:
-      "Altos niveles de ansiedad en pacientes de oncología y un ambiente hospitalario percibido como frío y deshumanizado.",
+      "Altos niveles de ansiedad en pacientes de al realizarse exámenes y un ambiente del centro percibido como frío y deshumanizado.",
     solution:
-      "Implementación de murales terapéuticos con temática de jardines y naturaleza en salas de quimioterapia, pasillos principales y áreas de espera.",
+      "Se realiza adaptación de mosaico del Centro UC Síndrome de Down, en nuevo resonador de Centro Médico Reñaca. Se realizó conversaciones con las distintas áreas de UC CHRISTUS y Siemens para asegurar la calidad y seguridad clínica de la instalación.",
     results: [
       "45% reducción en reportes de ansiedad de pacientes",
       "92% de feedback positivo de pacientes y familias",
-      "Mejora del 38% en adherencia a tratamientos",
-      "Reconocimiento como 'Hospital Humanizado' por MinSalud",
+      "Mejora del 38% en rapidez de exámenes",
+      "Reconocimiento como 'Centro médico Humanizado' por MinSalud",
     ],
     metrics: {
       patientSatisfaction: "92%",
@@ -39,10 +39,7 @@ const successStories = [
     testimonialAuthor: "Dr. María González",
     testimonialRole: "Directora de Oncología",
     images: [
-      "/placeholder.svg?key=hospital-before",
-      "/placeholder.svg?key=hospital-after",
-      "/placeholder.svg?key=hospital-mural1",
-      "/placeholder.svg?key=hospital-mural2",
+      "/ucchristus_renaca.png"
     ],
     artworks: [
       { title: "Jardín de Esperanza", artist: "María Elena Rodríguez" },
@@ -54,12 +51,12 @@ const successStories = [
   },
   {
     id: 2,
-    title: "Oficinas Inclusivas de TechCorp",
-    client: "TechCorp Solutions",
+    title: "Resonador Centro Médico Vitacura UC Christus (En proceso)",
+    client: "Uc Christus",
     sector: "Corporativo",
-    location: "Medellín, Colombia",
+    location: "Vitacura, Chile",
     duration: "2 meses",
-    completedDate: "Junio 2023",
+    completedDate: "Diciembre 2025",
     challenge:
       "Necesidad de reforzar valores de inclusión y diversidad, mejorar el bienestar laboral y diferenciarse como empleador responsable.",
     solution:
@@ -81,10 +78,7 @@ const successStories = [
     testimonialAuthor: "Carlos Ruiz",
     testimonialRole: "Director de Recursos Humanos",
     images: [
-      "/placeholder.svg?key=office-before",
-      "/placeholder.svg?key=office-after",
-      "/placeholder.svg?key=office-mural1",
-      "/placeholder.svg?key=office-workshop",
+      "/ucchristus_vitacura.png"
     ],
     artworks: [
       { title: "Conexiones Humanas", artist: "Diego Herrera" },
@@ -94,89 +88,7 @@ const successStories = [
     impact: "500+ empleados impactados positivamente",
     featured: true,
   },
-  {
-    id: 3,
-    title: "Clínica Pediátrica Arcoíris",
-    client: "Clínica Pediátrica Arcoíris",
-    sector: "Salud",
-    location: "Medellín, Colombia",
-    duration: "6 semanas",
-    completedDate: "Agosto 2023",
-    challenge: "Niños con miedo extremo a consultas médicas y experiencias traumáticas en el entorno hospitalario.",
-    solution:
-      "Ambientación completa con personajes amigables, elementos interactivos seguros y señalética lúdica diseñada específicamente para pediatría.",
-    results: [
-      "60% reducción en episodios de llanto durante consultas",
-      "Aumento significativo en cooperación durante exámenes",
-      "98% satisfacción de padres de familia",
-      "Reducción del 30% en tiempo promedio de consulta",
-    ],
-    metrics: {
-      cryingReduction: "60%",
-      parentSatisfaction: "98%",
-      consultationTime: "30%",
-      childCooperation: "85%",
-    },
-    testimonial:
-      "Es increíble el cambio que hemos visto. Ahora los niños llegan emocionados a sus citas médicas. Algunos incluso preguntan cuándo pueden volver a ver los murales.",
-    testimonialAuthor: "Dra. Ana Martínez",
-    testimonialRole: "Pediatra Jefe",
-    images: [
-      "/placeholder.svg?key=pediatric-before",
-      "/placeholder.svg?key=pediatric-after",
-      "/placeholder.svg?key=pediatric-characters",
-      "/placeholder.svg?key=pediatric-interactive",
-    ],
-    artworks: [
-      { title: "Aventuras Médicas", artist: "Ana Sofía López" },
-      { title: "Amigos del Hospital", artist: "Lucía Morales" },
-      { title: "Mundo de Colores", artist: "María Elena Rodríguez" },
-    ],
-    impact: "3,000+ niños atendidos en un ambiente más amigable",
-    featured: false,
-  },
-  {
-    id: 4,
-    title: "Centro Comercial Plaza Verde",
-    client: "Plaza Verde Shopping Center",
-    sector: "Comercial",
-    location: "Cali, Colombia",
-    duration: "4 meses",
-    completedDate: "Noviembre 2023",
-    challenge:
-      "Diferenciarse de la competencia y crear una experiencia de compra única que genere conexión emocional con los visitantes.",
-    solution:
-      "Instalación de arte rotativo en áreas comunes, creación de una galería permanente y eventos mensuales con los artistas.",
-    results: [
-      "25% aumento en tiempo de permanencia de visitantes",
-      "Incremento del 15% en ventas generales",
-      "Reconocimiento como 'Centro Comercial Socialmente Responsable'",
-      "Cobertura mediática nacional e internacional",
-    ],
-    metrics: {
-      visitDuration: "25%",
-      salesIncrease: "15%",
-      mediaReach: "2M+",
-      socialImpact: "100%",
-    },
-    testimonial:
-      "El arte inclusivo ha transformado nuestro centro comercial en un espacio cultural. Los visitantes no solo vienen a comprar, sino a vivir una experiencia única y significativa.",
-    testimonialAuthor: "Patricia Vásquez",
-    testimonialRole: "Gerente General",
-    images: [
-      "/placeholder.svg?key=mall-before",
-      "/placeholder.svg?key=mall-after",
-      "/placeholder.svg?key=mall-gallery",
-      "/placeholder.svg?key=mall-event",
-    ],
-    artworks: [
-      { title: "Encuentros Urbanos", artist: "Diego Herrera" },
-      { title: "Colores de la Ciudad", artist: "Roberto Silva" },
-      { title: "Comunidad Vibrante", artist: "Carlos Mendoza" },
-    ],
-    impact: "50,000+ visitantes mensuales expuestos al arte inclusivo",
-    featured: false,
-  },
+ 
 ]
 
 const sectors = ["Todos", "Salud", "Corporativo", "Comercial", "Educativo"]
@@ -276,7 +188,7 @@ export function SuccessStories() {
             >
               <div className="relative aspect-video">
                 <Image
-                  src={story.images[1] || "/placeholder.svg"}
+                  src={story.images[0] || "/placeholder.svg"}
                   alt={story.title}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-300"

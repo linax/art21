@@ -6,35 +6,35 @@ import Link from "next/link"
 const featuredProjects = [
   {
     id: 1,
-    name: "UC Christus - Sala de Espera Pediatría",
+    name: "Resonador Centro Médico Reñaca UC Christus",
     location: "Santiago, Chile",
-    image: "/placeholder-hospital-after.png",
+    image: "/ucchristus_renaca.png",
     description:
-      "Transformación completa de sala de espera pediátrica con murales vibrantes que reducen la ansiedad infantil en un 45%.",
+      "Se realiza adaptación de mosaico del Centro UC Síndrome de Down, en nuevo resonador de Centro Médico Reñaca. Se realizó conversaciones con las distintas áreas de UC CHRISTUS y Siemens para asegurar la calidad y seguridad clínica de la instalación.",
     impact: "12 artistas beneficiados",
     artworks: 8,
-    foundation: "Fundación Complementa",
+    foundation: "Centro UC Síndrome de Down",
   },
   {
     id: 2,
-    name: "Clínica Santa María - Pasillo Oncología",
+    name: "Resonador Centro médico Vitacura, UC Christus",
     location: "Santiago, Chile",
-    image: "/placeholder-office-after.png",
+    image: "/ucchristus_vitacura.png",
     description:
       "Intervención artística en pasillos de oncología que mejora el estado anímico de pacientes y familiares.",
     impact: "8 artistas beneficiados",
     artworks: 12,
-    foundation: "Fundación Incluir",
+    foundation: "Centro UC Síndrome de Down",
   },
   {
     id: 3,
-    name: "Centro Médico San Joaquín - Cafetería",
+    name: "Centro Médico San Joaquín - Cafetería (maqueta)",
     location: "Santiago, Chile",
-    image: "/placeholder-health-space.png",
+    image: "/cafeteria-hospital.jpg",
     description: "Espacio de descanso renovado con arte inclusivo que promueve bienestar y conversación.",
-    impact: "6 artistas beneficiados",
-    artworks: 5,
-    foundation: "Fundación Nosotros",
+    impact: "Mejora bienestar staff y pacientes",
+    artworks: 3,
+    foundation: "Fundación Complementa",
   },
 ]
 

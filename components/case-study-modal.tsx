@@ -96,7 +96,7 @@ export function CaseStudyModal({ story, isOpen, onClose }: CaseStudyModalProps) 
           <TabsContent value="overview" className="space-y-6">
             {/* Hero Image */}
             <div className="relative aspect-video rounded-lg overflow-hidden">
-              <Image src={story.images[1] || "/placeholder.svg"} alt={story.title} fill className="object-cover" />
+              <Image src={story.images[0] || "/placeholder.svg"} alt={story.title} fill className="object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
               <div className="absolute bottom-4 left-4 right-4">
                 <div className="grid grid-cols-3 gap-4">

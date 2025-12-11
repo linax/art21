@@ -15,10 +15,10 @@ import { FoundationModal } from "./foundation-modal"
 const foundations = [
   {
     id: 1,
-    name: "Fundación Esperanza",
-    logo: "/placeholder.svg?key=logo-esperanza",
-    city: "Bogotá",
-    region: "Cundinamarca",
+    name: "Fundación Complementa",
+    logo: "/fundacion_complementa.png",
+    city: "Santiago",
+    region: "Lo barnechea",
     founded: 2010,
     mission:
       "Promover la inclusión social y el desarrollo integral de personas con síndrome de Down a través del arte, la educación y el trabajo.",
@@ -40,7 +40,7 @@ const foundations = [
       address: "Calle 123 #45-67, Bogotá",
     },
     coordinates: { lat: 4.711, lng: -74.0721 },
-    image: "/placeholder.svg?key=foundation-esperanza",
+    image: "/fundacion_complementa.png",
     testimonial:
       "Trabajar con Art21 ha sido transformador. Ver nuestros artistas reconocidos en espacios corporativos nos llena de orgullo y esperanza.",
     director: "María Elena Rodríguez",
@@ -57,10 +57,10 @@ const foundations = [
   },
   {
     id: 2,
-    name: "Fundación Arcoíris",
-    logo: "/placeholder.svg?key=logo-arcoiris",
-    city: "Medellín",
-    region: "Antioquia",
+    name: "Centro UC Síndrome de Down",
+    logo: "/centrouc.png",
+    city: "Santiago",
+    region: "Ñuñoa",
     founded: 2008,
     mission:
       "Crear oportunidades de expresión artística y desarrollo personal para jóvenes con discapacidad intelectual en Antioquia.",
@@ -82,7 +82,7 @@ const foundations = [
       address: "Carrera 70 #52-20, Medellín",
     },
     coordinates: { lat: 6.2442, lng: -75.5812 },
-    image: "/placeholder.svg?key=foundation-arcoiris",
+    image: "/centrouc.png",
     testimonial:
       "La alianza con Art21 ha abierto nuevas puertas para nuestros artistas. Es emocionante ver cómo su trabajo impacta positivamente en diferentes espacios.",
     director: "Roberto Silva Martínez",
@@ -99,8 +99,8 @@ const foundations = [
   },
   {
     id: 3,
-    name: "Fundación Luz",
-    logo: "/placeholder.svg?key=logo-luz",
+    name: "Fundación Edu Down",
+    logo: "/edudown.png",
     city: "Cali",
     region: "Valle del Cauca",
     founded: 2012,
@@ -124,7 +124,7 @@ const foundations = [
       address: "Avenida 6N #23-45, Cali",
     },
     coordinates: { lat: 3.4516, lng: -76.532 },
-    image: "/placeholder.svg?key=foundation-luz",
+    image: "/edudown.png",
     testimonial:
       "Art21 ha sido un socio invaluable. Juntos hemos logrado que el arte de nuestros participantes llegue a lugares que nunca imaginamos.",
     director: "Ana Patricia González",
@@ -137,48 +137,6 @@ const foundations = [
       { name: "Roberto Silva", specialty: "Arte Digital" },
       { name: "Carmen Delgado", specialty: "Mandálicos" },
       { name: "Andrés Moreno", specialty: "Abstracto" },
-    ],
-  },
-  {
-    id: 4,
-    name: "Fundación Corazones Unidos",
-    logo: "/placeholder.svg?key=logo-corazones",
-    city: "Barranquilla",
-    region: "Atlántico",
-    founded: 2015,
-    mission:
-      "Unir corazones a través del arte, creando puentes de inclusión y oportunidades de desarrollo para personas con discapacidad intelectual.",
-    vision:
-      "Ser reconocidos en la región Caribe como líderes en programas de inclusión social a través del arte y la cultura.",
-    services: [
-      "Talleres de arte comunitario",
-      "Programas de inclusión educativa",
-      "Eventos culturales inclusivos",
-      "Capacitación a familias",
-    ],
-    artists: 15,
-    programs: 6,
-    yearsActive: 9,
-    contact: {
-      phone: "+57 5 678-9012",
-      email: "unidos@corazones.org.co",
-      website: "www.corazonesunidos.org.co",
-      address: "Calle 84 #43-25, Barranquilla",
-    },
-    coordinates: { lat: 10.9639, lng: -74.7964 },
-    image: "/placeholder.svg?key=foundation-corazones",
-    testimonial:
-      "La colaboración con Art21 ha multiplicado el impacto de nuestro trabajo. Vemos cómo el arte de nuestros participantes transforma espacios y vidas.",
-    director: "Carlos Eduardo Pérez",
-    achievements: [
-      "Reconocimiento Regional Caribe 2022",
-      "Programa Destacado MinEducación",
-      "Alianza con Sector Privado Regional",
-    ],
-    featuredArtists: [
-      { name: "Isabella Martínez", specialty: "Collage" },
-      { name: "Joaquín Herrera", specialty: "Fotografía" },
-      { name: "Valentina Castro", specialty: "Textiles" },
     ],
   },
 ]

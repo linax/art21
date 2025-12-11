@@ -7,7 +7,7 @@ const testimonials = [
     name: "Dr. José Pérez",
     position: "Director Médico",
     institution: "UC Christus",
-    image: "/placeholder-artist1.png",
+    image: "/medico.png",
     quote:
       "El arte de Art21 transformó completamente nuestra sala de espera pediátrica. Los niños llegan más tranquilos y los padres comentan constantemente sobre el ambiente acogedor. Además, saber que estamos apoyando la inclusión hace que el proyecto sea aún más significativo.",
     rating: 5,
@@ -17,7 +17,7 @@ const testimonials = [
     name: "María González",
     position: "Jefa de Operaciones",
     institution: "Clínica Santa María",
-    image: "/placeholder-artist2.png",
+    image: "/jefa_operaciones.png",
     quote:
       "Trabajar con Art21 fue una experiencia excepcional. El equipo entendió perfectamente nuestras necesidades y el resultado superó nuestras expectativas. Los pacientes de oncología ahora tienen un espacio más humano y esperanzador.",
     rating: 5,
@@ -27,7 +27,7 @@ const testimonials = [
     name: "Sebastián Torres",
     position: "Artista",
     institution: "Fundación Incluir",
-    image: "/placeholder-artist3.png",
+    image: "/adulto_Artista.png",
     quote:
       "Art21 me dio la oportunidad de mostrar mi arte en lugares importantes. Ver mi trabajo en un hospital, ayudando a las personas a sentirse mejor, es el mejor regalo que he recibido. Me siento orgulloso y valorado.",
     rating: 5,
