@@ -16,13 +16,13 @@ const artists = [
     id: 1,
     name: "María Elena Rodríguez",
     age: 28,
-    foundation: "Fundación Esperanza",
-    city: "Bogotá",
+    foundation: "Centro UC Síndrome de Down",
+    city: "Santiago",
     specialties: ["Acuarela", "Naturaleza"],
     bio: "María Elena es una artista apasionada por la naturaleza y los colores vibrantes. Su trabajo refleja su amor por los jardines y su conexión profunda con el mundo natural.",
     story:
       "Desde pequeña, María Elena mostró un talento especial para capturar la belleza de las plantas y flores. Su obra 'Jardín de Esperanza' nació de su experiencia cuidando el jardín de su fundación, donde encontró paz y inspiración. A través de sus acuarelas, María Elena transmite mensajes de esperanza y renovación.",
-    image: "/placeholder.svg?key=artist1",
+    image: "/artista1.png",
     artworks: [
       { id: 1, title: "Jardín de Esperanza", image: "/placeholder.svg?key=art1" },
       { id: 2, title: "Flores del Alma", image: "/placeholder.svg?key=art2" },
@@ -37,13 +37,13 @@ const artists = [
     id: 2,
     name: "Carlos Mendoza",
     age: 32,
-    foundation: "Fundación Arcoíris",
-    city: "Medellín",
+    foundation: "Centro UC Síndrome de Down",
+    city: "Santiago",
     specialties: ["Óleo", "Abstracto"],
     bio: "Carlos es conocido por sus composiciones abstractas llenas de energía y movimiento. Su trabajo explora las emociones humanas a través de formas y colores dinámicos.",
     story:
       "Carlos descubrió su pasión por el arte abstracto cuando comenzó a experimentar con diferentes formas de expresar sus emociones. Sus 'Círculos de Alegría' representan su visión optimista del mundo y su creencia en las conexiones humanas. Cada pincelada refleja su personalidad vibrante y su deseo de inspirar alegría en otros.",
-    image: "/placeholder.svg?key=artist2",
+    image: "/adulto_Artista.png",
     artworks: [
       { id: 4, title: "Círculos de Alegría", image: "/placeholder.svg?key=art4" },
       { id: 5, title: "Energía Vital", image: "/placeholder.svg?key=art5" },
@@ -59,13 +59,13 @@ const artists = [
     id: 3,
     name: "Ana Sofía López",
     age: 25,
-    foundation: "Fundación Esperanza",
-    city: "Cali",
+    foundation: "Fundación Complementa",
+    city: "Santiago",
     specialties: ["Mixta", "Figurativo"],
     bio: "Ana Sofía combina diferentes técnicas para crear obras figurativas que cuentan historias profundas sobre transformación y crecimiento personal.",
     story:
       "Las mariposas han sido siempre una fuente de inspiración para Ana Sofía. Ve en ellas un símbolo perfecto de transformación y belleza. Su serie 'Mariposas del Alma' nació de su propio proceso de crecimiento personal y su deseo de inspirar a otros a abrazar el cambio como algo hermoso y natural.",
-    image: "/placeholder.svg?key=artist3",
+    image: "/artista2.png",
     artworks: [
       { id: 7, title: "Mariposas del Alma", image: "/placeholder.svg?key=art7" },
       { id: 8, title: "Metamorfosis", image: "/placeholder.svg?key=art8" },
@@ -77,75 +77,11 @@ const artists = [
       "Cada mariposa que pinto lleva un pedacito de mi alma y un mensaje de esperanza para quien la observe.",
     videoUrl: null,
   },
-  {
-    id: 4,
-    name: "Diego Herrera",
-    age: 30,
-    foundation: "Fundación Luz",
-    city: "Barranquilla",
-    specialties: ["Digital", "Mandálicos"],
-    bio: "Diego es pionero en el arte digital dentro de su comunidad. Sus mandalas digitales combinan precisión técnica con profundidad espiritual.",
-    story:
-      "Diego encontró en el arte digital una nueva forma de expresión que le permite crear con una precisión que antes no podía alcanzar. Sus mandalas nacen de su búsqueda interior de paz y equilibrio. Cada diseño es una meditación visual que invita al observador a encontrar su propio centro de calma.",
-    image: "/placeholder.svg?key=artist4",
-    artworks: [
-      { id: 10, title: "Mandala de Paz", image: "/placeholder.svg?key=art10" },
-      { id: 11, title: "Círculo Sagrado", image: "/placeholder.svg?key=art11" },
-      { id: 12, title: "Geometría del Alma", image: "/placeholder.svg?key=art12" },
-    ],
-    achievements: ["Innovación en Arte Digital 2023", "Exposición Virtual Internacional"],
-    available: true,
-    testimonial:
-      "El arte digital me permite crear mundos perfectos donde todo está en armonía. Es mi forma de meditar.",
-    videoUrl: "https://example.com/diego-video",
-  },
-  {
-    id: 5,
-    name: "Lucía Morales",
-    age: 27,
-    foundation: "Fundación Arcoíris",
-    city: "Cartagena",
-    specialties: ["Acuarela", "Naturaleza"],
-    bio: "Lucía crea paisajes mágicos que transportan al observador a mundos de fantasía llenos de color y vida.",
-    story:
-      "Inspirada por los cuentos de hadas que leía en su infancia, Lucía desarrolló un estilo único que combina la realidad con la fantasía. Su 'Bosque Encantado' es el resultado de años de perfeccionar su técnica para crear atmósferas mágicas que despiertan la imaginación y la nostalgia por la inocencia de la niñez.",
-    image: "/placeholder.svg?key=artist5",
-    artworks: [
-      { id: 13, title: "Bosque Encantado", image: "/placeholder.svg?key=art13" },
-      { id: 14, title: "Reino de Hadas", image: "/placeholder.svg?key=art14" },
-      { id: 15, title: "Sendero Mágico", image: "/placeholder.svg?key=art15" },
-    ],
-    achievements: ["Premio Mejor Paisaje 2022", "Exposición 'Mundos Fantásticos'"],
-    available: true,
-    testimonial: "Pinto los mundos que veo en mis sueños, lugares donde todo es posible y la magia existe.",
-    videoUrl: null,
-  },
-  {
-    id: 6,
-    name: "Roberto Silva",
-    age: 29,
-    foundation: "Fundación Luz",
-    city: "Bucaramanga",
-    specialties: ["Óleo", "Abstracto"],
-    bio: "Roberto combina su amor por las matemáticas con el arte, creando composiciones geométricas que exploran las emociones humanas.",
-    story:
-      "Roberto siempre fue fascinado por los números y las formas geométricas. Su arte nace de la intersección entre la lógica matemática y la expresión emocional. 'Geometría del Corazón' representa su filosofía de que incluso los sentimientos más complejos pueden encontrar orden y belleza a través del arte.",
-    image: "/placeholder.svg?key=artist6",
-    artworks: [
-      { id: 16, title: "Geometría del Corazón", image: "/placeholder.svg?key=art16" },
-      { id: 17, title: "Ecuaciones Emocionales", image: "/placeholder.svg?key=art17" },
-      { id: 18, title: "Simetría del Alma", image: "/placeholder.svg?key=art18" },
-    ],
-    achievements: ["Reconocimiento Arte y Ciencia 2023", "Exposición 'Matemáticas del Arte'"],
-    available: true,
-    testimonial:
-      "En cada línea y cada ángulo encuentro una forma de expresar lo que siento. El arte y las matemáticas son el mismo lenguaje.",
-    videoUrl: "https://example.com/roberto-video",
-  },
+  
 ]
 
-const foundations = ["Todas", "Fundación Esperanza", "Fundación Arcoíris", "Fundación Luz"]
-const cities = ["Todas", "Bogotá", "Medellín", "Cali", "Barranquilla", "Cartagena", "Bucaramanga"]
+const foundations = ["Todas", "Centro UC Síndrome de Down", "Fundación Complementa", "Fundación EduDown"]
+const cities = ["Todas", "Santiago", "Rancagua", "Concepción"]
 const specialties = [
   "Todas",
   "Acuarela",
