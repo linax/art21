@@ -16,19 +16,19 @@ const SAMPLE_DESIGNS = [
     id: 1,
     name: "Naturaleza Vibrante",
     artist: "María José",
-    image: "/placeholder-ffq92.png",
+    image: "/obras/3.png",
   },
   {
     id: 2,
     name: "Geometría Armónica",
     artist: "Sebastián",
-    image: "/placeholder-gjhps.png",
+    image : "/obras/4.png",
   },
   {
     id: 3,
     name: "Abstracto Expresivo",
     artist: "Valentina",
-    image: "/placeholder-xurt3.png",
+    image: "/obras/12.png",
   },
 ]
 

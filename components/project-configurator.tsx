@@ -17,26 +17,26 @@ const SAMPLE_DESIGNS = [
     id: 1,
     name: "Naturaleza Vibrante",
     artist: "María José",
-    foundation: "Fundación Complementa",
-    image: "/placeholder-ffq92.png",
+    foundation: "Centro UC Síndrome de Down",
+    image: "/obras/3.png",
     story:
       "María José encuentra inspiración en los jardines de su fundación, donde pasa horas observando flores y mariposas.",
   },
   {
     id: 2,
-    name: "Geometría Armónica",
+    name: "Abstracto Expresivo",
     artist: "Sebastián",
-    foundation: "Fundación Incluir",
-    image: "/placeholder-gjhps.png",
+    foundation: "Centro UC Síndrome de Down",
+    image: "/obras/4.png",
     story: "Sebastián ama las formas geométricas y los colores brillantes. Su arte refleja orden y alegría.",
   },
   {
     id: 3,
-    name: "Abstracto Expresivo",
-    artist: "Valentina",
-    foundation: "Fundación Nosotros",
-    image: "/placeholder-xurt3.png",
-    story: "Valentina expresa sus emociones a través de pinceladas libres y colores que transmiten energía positiva.",
+    name: "Serie Pavo Real",
+    artist: "Felipe",
+    foundation: "Fundación Complementa",
+    image: "/obras/12.png",
+    story: "Felipe expresa su creatividad a través de colores llamativos y alegres.",
   },
 ]
 
@@ -106,7 +106,7 @@ export function ProjectConfigurator() {
   }
 
   const canProceedToStep2 = uploadedFiles.length > 0 && detectedDimensions !== null
-  const canProceedToStep3 = projectData.spaceType && projectData.width && projectData.height && projectData.artworkCount
+  const canProceedToStep3 = projectData.spaceType !== ""
   const canProceedToVisualization = selectedDesign !== null
 
   const handleContinueToVisualization = () => {

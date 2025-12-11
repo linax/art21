@@ -6,49 +6,46 @@ import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { ArrowLeft, Maximize2, RotateCw, Users, CheckCircle2, ArrowRight } from "lucide-react"
 
+ 
+
+
 const SAMPLE_DESIGNS = [
   {
     id: 1,
     name: "Naturaleza Vibrante",
     artist: "María José",
-    foundation: "Fundación Complementa",
-    image: "/placeholder-ffq92.png",
+    foundation: "Centro UC Síndrome de Down",
+   image: "/obras/3.png",
   },
   {
     id: 2,
     name: "Geometría Armónica",
     artist: "Sebastián",
-    foundation: "Fundación Incluir",
-    image: "/placeholder-gjhps.png",
+    foundation: "Centro UC Síndrome de Down",
+    image: "/obras/4.png",
   },
   {
     id: 3,
-    name: "Abstracto Expresivo",
-    artist: "Valentina",
-    foundation: "Fundación Nosotros",
-    image: "/placeholder-xurt3.png",
+    name: "Serie pavo real",
+    artist: "Felipe",
+    foundation: "Fundación Complementa",
+    image: "/obras/12.png",
   },
 ]
 
 const ALTERNATIVE_RENDERS = [
   {
     id: 1,
-    name: "Composición Central",
-    image: "/placeholder-health-space.png",
-    description: "Obra principal en pared central",
+    name: "Mural derecho",
+    image: "/simulacion/pasillo_mural_derecho.png",
+    description: "Obra principal en pared derecha",
   },
   {
     id: 2,
-    name: "Díptico Lateral",
-    image: "/placeholder-corporate-space.png",
+    name: "Ambos muros",
+    image: "/simulacion/pasillo_ambos_murales.png",
     description: "Dos obras complementarias",
-  },
-  {
-    id: 3,
-    name: "Tríptico Panorámico",
-    image: "/placeholder-products.png",
-    description: "Tres obras en secuencia",
-  },
+  }
 ]
 
 export function VisualizationQuote() {
@@ -60,9 +57,9 @@ export function VisualizationQuote() {
 
   const designId = searchParams.get("designId")
   const spaceType = searchParams.get("spaceType")
-  const width = Number.parseFloat(searchParams.get("width") || "0")
-  const height = Number.parseFloat(searchParams.get("height") || "0")
-  const depth = Number.parseFloat(searchParams.get("depth") || "0")
+  const width = Number.parseFloat(searchParams.get("width") || "4.5")
+  const height = Number.parseFloat(searchParams.get("height") || "2.8")
+  const depth = Number.parseFloat(searchParams.get("depth") || "6.2")
   const artworkCount = Number.parseInt(searchParams.get("artworkCount") || "1")
   const preferences = searchParams.get("preferences")
 
@@ -70,10 +67,10 @@ export function VisualizationQuote() {
 
   // Calculate quote
   const area = width * height
-  const basePrice = area * 450 // $450 per m²
-  const artworkPrice = artworkCount * 800 // $800 per artwork
-  const installationPrice = 1200 // Fixed installation
-  const certificationPrice = 500 // ATI certification
+  const basePrice = area * 10000 // $450 per m²
+  const artworkPrice = artworkCount * 250000 // $800 per artwork
+  const installationPrice = 100000 // Fixed installation
+  const certificationPrice = 100000  // ATI certification
   const totalPrice = basePrice + artworkPrice + installationPrice + certificationPrice
   const artistsBenefited = Math.ceil(artworkCount * 1.5)
 
@@ -109,7 +106,7 @@ export function VisualizationQuote() {
               <div className="w-24 h-24 border-4 border-primary border-t-transparent rounded-full animate-spin absolute top-0"></div>
             </div>
             <div className="text-center">
-              <h2 className="text-2xl font-bold text-foreground mb-2">Generando visualización 3D</h2>
+              <h2 className="text-2xl font-bold text-foreground mb-2">Generando visualización</h2>
               <p className="text-muted-foreground">Estamos creando renders personalizados de tu espacio...</p>
             </div>
             <div className="w-full max-w-md bg-muted rounded-full h-2 overflow-hidden">
@@ -142,7 +139,7 @@ export function VisualizationQuote() {
           <Card className="overflow-hidden">
             <div className="relative aspect-video bg-muted">
               <img
-                src={showBefore ? "/placeholder-dhyrp.png" : selectedRender.image}
+                src={showBefore ? "/simulacion/pasillo_original.png" : selectedRender.image}
                 alt="Render 3D"
                 className="w-full h-full object-cover"
               />
@@ -158,7 +155,7 @@ export function VisualizationQuote() {
                 </Button>
               </div>
               <div className="absolute bottom-4 left-4 bg-black/70 text-white px-3 py-1 rounded-full text-sm">
-                Vista 360° interactiva
+                Vista 360° interactiva (pronto)
               </div>
             </div>
             <div className="p-4 bg-card">
@@ -170,7 +167,7 @@ export function VisualizationQuote() {
           {/* Alternative Renders */}
           <div>
             <h2 className="text-xl font-bold text-foreground mb-4">Alternativas sugeridas</h2>
-            <div className="grid grid-cols-3 gap-4">
+            <div className="grid grid-cols-2 gap-4">
               {ALTERNATIVE_RENDERS.map((render) => (
                 <Card
                   key={render.id}
@@ -215,7 +212,7 @@ export function VisualizationQuote() {
                   <p className="text-sm text-muted-foreground mb-3">{selectedDesign.foundation}</p>
                   <div className="inline-flex items-center px-3 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium">
                     <CheckCircle2 className="w-4 h-4 mr-1" />
-                    Certificación ATI
+                    Cumplimiento normas sanitarias
                   </div>
                 </div>
               </div>
@@ -242,7 +239,7 @@ export function VisualizationQuote() {
                 <span className="font-medium text-foreground">${installationPrice.toLocaleString()}</span>
               </div>
               <div className="flex justify-between text-sm">
-                <span className="text-muted-foreground">Certificación ATI</span>
+                <span className="text-muted-foreground">Certificación Normativa</span>
                 <span className="font-medium text-foreground">${certificationPrice.toLocaleString()}</span>
               </div>
 

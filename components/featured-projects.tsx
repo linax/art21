@@ -28,7 +28,7 @@ const featuredProjects = [
   },
   {
     id: 3,
-    name: "Centro Médico San Joaquín - Cafetería (maqueta)",
+    name: "Centro Médico San Joaquín - Cafetería (Prototipo)",
     location: "Santiago, Chile",
     image: "/cafeteria-hospital.jpg",
     description: "Espacio de descanso renovado con arte inclusivo que promueve bienestar y conversación.",

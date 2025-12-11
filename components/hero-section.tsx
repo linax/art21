@@ -22,10 +22,7 @@ export function HeroSection() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Content */}
           <div className="text-center lg:text-left">
-            <div className="inline-flex items-center px-4 py-2 bg-secondary/10 rounded-full text-secondary-foreground mb-6">
-              <Sparkles className="w-4 h-4 mr-2" />
-              <span className="text-sm font-medium">Empresa B con propósito social</span>
-            </div>
+        
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-balance mb-6">
               Arte inclusivo que crea <span className="text-primary">experiencias de bienestar</span> en espacios de
