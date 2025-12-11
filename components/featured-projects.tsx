@@ -12,7 +12,7 @@ const featuredProjects = [
     description:
       "Se realiza adaptación de mosaico del Centro UC Síndrome de Down, en nuevo resonador de Centro Médico Reñaca. Se realizó conversaciones con las distintas áreas de UC CHRISTUS y Siemens para asegurar la calidad y seguridad clínica de la instalación.",
     impact: "12 artistas beneficiados",
-    artworks: 8,
+    artworks: 1,
     foundation: "Centro UC Síndrome de Down",
   },
   {
@@ -23,7 +23,7 @@ const featuredProjects = [
     description:
       "Intervención artística en pasillos de oncología que mejora el estado anímico de pacientes y familiares.",
     impact: "8 artistas beneficiados",
-    artworks: 12,
+    artworks: 1,
     foundation: "Centro UC Síndrome de Down",
   },
   {
@@ -33,7 +33,7 @@ const featuredProjects = [
     image: "/cafeteria-hospital.jpg",
     description: "Espacio de descanso renovado con arte inclusivo que promueve bienestar y conversación.",
     impact: "Mejora bienestar staff y pacientes",
-    artworks: 3,
+    artworks: 2,
     foundation: "Fundación Complementa",
   },
 ]

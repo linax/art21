@@ -31,7 +31,7 @@ const foundations = [
       "Exposiciones y eventos culturales",
     ],
     artists: 18,
-    programs: 5,
+    programs: 2,
     yearsActive: 14,
     contact: {
       phone: "+57 1 234-5678",
@@ -73,7 +73,7 @@ const foundations = [
       "Comercialización de obras de arte",
     ],
     artists: 25,
-    programs: 7,
+    programs: 3,
     yearsActive: 16,
     contact: {
       phone: "+57 4 567-8901",
@@ -115,7 +115,7 @@ const foundations = [
       "Acompañamiento psicosocial",
     ],
     artists: 12,
-    programs: 4,
+    programs: 2,
     yearsActive: 12,
     contact: {
       phone: "+57 2 345-6789",

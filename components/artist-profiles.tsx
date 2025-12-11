@@ -22,7 +22,7 @@ const artists = [
     bio: "María Elena es una artista apasionada por la naturaleza y los colores vibrantes. Su trabajo refleja su amor por los jardines y su conexión profunda con el mundo natural.",
     story:
       "Desde pequeña, María Elena mostró un talento especial para capturar la belleza de las plantas y flores. Su obra 'Jardín de Esperanza' nació de su experiencia cuidando el jardín de su fundación, donde encontró paz y inspiración. A través de sus acuarelas, María Elena transmite mensajes de esperanza y renovación.",
-    image: "/artista1.png",
+    image: "/artistas/artista3.png",
     artworks: [
       { id: 1, title: "Jardín de Esperanza", image: "/placeholder.svg?key=art1" },
       { id: 2, title: "Flores del Alma", image: "/placeholder.svg?key=art2" },
@@ -65,7 +65,7 @@ const artists = [
     bio: "Ana Sofía combina diferentes técnicas para crear obras figurativas que cuentan historias profundas sobre transformación y crecimiento personal.",
     story:
       "Las mariposas han sido siempre una fuente de inspiración para Ana Sofía. Ve en ellas un símbolo perfecto de transformación y belleza. Su serie 'Mariposas del Alma' nació de su propio proceso de crecimiento personal y su deseo de inspirar a otros a abrazar el cambio como algo hermoso y natural.",
-    image: "/artista2.png",
+    image: "/artistas/artista4.png",
     artworks: [
       { id: 7, title: "Mariposas del Alma", image: "/placeholder.svg?key=art7" },
       { id: 8, title: "Metamorfosis", image: "/placeholder.svg?key=art8" },
