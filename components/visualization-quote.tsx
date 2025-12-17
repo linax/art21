@@ -67,7 +67,7 @@ export function VisualizationQuote() {
 
   // Calculate quote
   const area = width * height
-  const basePrice = area * 10000 // $450 per m²
+  const basePrice = area * 50000 // $450 per m²
   const artworkPrice = artworkCount * 250000 // $800 per artwork
   const installationPrice = 100000 // Fixed installation
   const certificationPrice = 100000  // ATI certification
